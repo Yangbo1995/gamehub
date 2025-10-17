@@ -1,0 +1,85 @@
+{
+    // 使用 IntelliSense 了解相关属性。 
+    // 悬停以查看现有属性的描述。
+    // 欲了解更多信息，请访问: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "gamehub",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "gamehub (profile mode)",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "gamehub (release mode)",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        },
+        {
+            "name": "flutter_game_hangman",
+            "cwd": "lib/game/flutter_game_hangman",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "flutter_game_hangman (profile mode)",
+            "cwd": "lib/game/flutter_game_hangman",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "flutter_game_hangman (release mode)",
+            "cwd": "lib/game/flutter_game_hangman",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        },
+        {
+            "name": "flutter_game_pacman",
+            "cwd": "lib/game/flutter_game_pacman",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "flutter_game_pacman (profile mode)",
+            "cwd": "lib/game/flutter_game_pacman",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "flutter_game_pacman (release mode)",
+            "cwd": "lib/game/flutter_game_pacman",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        },
+        {
+            "name": "flutter_game_tetris",
+            "cwd": "lib/game/flutter_game_tetris",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "flutter_game_tetris (profile mode)",
+            "cwd": "lib/game/flutter_game_tetris",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "flutter_game_tetris (release mode)",
+            "cwd": "lib/game/flutter_game_tetris",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        }
+    ]
+}
